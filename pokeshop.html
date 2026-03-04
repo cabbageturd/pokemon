@@ -1,0 +1,161 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <title>Poké Mart Hobby Shop</title>
+    <style>
+        body { font-family: Arial, sans-serif; 
+            background-color: white; 
+            margin: 20px; }
+        h1 { text-align: center; 
+            font-size: 2em; 
+            margin-bottom: 30px; }
+        
+        /* Main Layout Table */
+        .layout-table { width: 100%; 
+            border-collapse: collapse; }
+        .sidebar { width: 20%; 
+            vertical-align: top; 
+            padding-right: 20px;
+            font-size: 0.9em; }
+        .main-content { width: 80%; 
+            vertical-align: top; }
+
+        /* Nested Product Grid */
+        .product-grid { width: 100%; 
+            border-collapse: separate; 
+            border-spacing: 15px; }
+        .product-card { width: 25%; 
+            vertical-align: top; 
+            text-align: left; }
+        .product-card img { width: 100%; 
+            height: auto; 
+            border: 1px solid #ddd; }
+        .product-info { font-weight: bold; 
+            font-size: 0.85em; 
+            margin-top: 8px; }
+
+        /* Form Styling */
+        input[type="text"], textarea { width: 100%; 
+            margin-bottom: 10px; 
+            border: 1px solid #ccc; 
+            padding: 3px; }
+        label { font-weight: bold; 
+            display: block; 
+            margin-top: 10px; }
+
+        .nav-link { text-align: center; 
+            margin-bottom: 20px; }
+        .nav-link a { font-weight: bold; 
+            color: #953eff; 
+            text-decoration: none; 
+            border: 1px solid #953eff; 
+            padding: 10px; 
+            border-radius: 5px;
+            margin-bottom: 1px; 
+            display: inline-block; }
+        .nav-link a:hover { background-color: #953eff; 
+            color: white; }
+        .nav-link { margin-inline-end: auto;}
+        
+    </style>
+</head>
+
+<div class="nav-link">
+        <a href="pokedex.html">Go to Midterm Lab: Poke Dex</a>
+    </div>
+
+<div class="nav-link">
+        <a href="index.html">Go to Midterm Lab: Main Page</a>
+    </div>
+
+<body>
+
+    <h1>Poké Mart Hobby Shop</h1>
+
+    <table class="layout-table">
+        <tr>
+            <td class="sidebar">
+                <h2>Contact Us</h2>
+                <p>Email: <a href="mailto:info@pokemart.com">info@pokemart.com</a></p>
+                <p>Phone: (123) 456-7890</p>
+            </td>
+   <table class="layout-table">
+        <tr>
+            <td class="sidebar">
+                <form>
+                    <p><strong>Fill up the form:</strong></p>
+                    
+                    <label>First Name:</label>
+                    <input type="text" name="fname">
+
+                    <label>Middle Name:</label>
+                    <input type="text" name="mname">
+
+                    <label>Last Name:</label>
+                    <input type="text" name="lname">
+
+                    <label>Email:</label>
+                    <input type="text" name="email">
+
+                    <label>Address:</label>
+                    <input type="text" name="address">
+
+                    <label>Contact Number:</label>
+                    <input type="text" name="contact">
+
+                    <label>Note to the seller:</label>
+                    <textarea rows="4"></textarea>
+
+                    <p><strong>Choose Payment Method:</strong></p>
+                    <input type="radio" name="pay" value="cod"> Cash On Delivery<br>
+                    <input type="radio" name="pay" value="bank"> Bank Transfer<br>
+                    <input type="radio" name="pay" value="gpc"> GCash/PayMaya
+                </form>
+            </td>
+
+            <td class="main-content">
+                <table class="product-grid">
+                    <tr>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/006.png" alt="Charizard Model">
+                            <div class="product-info">HG Charizard (Revive ver.) ₱700 <input type="checkbox"></div>
+                        </td>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/003.png" alt="Venusaur Model">
+                            <div class="product-info">HG Venusaur (Revive ver.) ₱700 <input type="checkbox"></div>
+                        </td>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/009.png" alt="Blastoise Model">
+                            <div class="product-info">HG Blastoise (Full Armor) ₱1,500 <input type="checkbox"></div>
+                        </td>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/150.png" alt="Mewtwo Model">
+                            <div class="product-info">MG Mewtwo (Awakened) ₱2,850 <input type="checkbox"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/248.png" alt="Tyranitar Model">
+                            <div class="product-info">MG Tyranitar Epyon ₱3,400 <input type="checkbox"></div>
+                        </td>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/212.png" alt="Scizor Model">
+                            <div class="product-info">MG Scizor Rouge Ootori ₱2,300 <input type="checkbox"></div>
+                        </td>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/257.png" alt="Blaziken Model">
+                            <div class="product-info">MG Blaziken Turn Red ₱3,500 <input type="checkbox"></div>
+                        </td>
+                        <td class="product-card">
+                            <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/384.png" alt="Rayquaza Model">
+                            <div class="product-info">MG Rayquaza Astray ₱5,000 <input type="checkbox"></div>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

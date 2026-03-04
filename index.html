@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokémon Data List</title>
+    <link rel="icon" type="image/png" href="https://assets.pokemon.com/static2/_ui/img/favicon.ico">
+    <style>
+        body { font-family: sans-serif; background-color: #f0f0f0; padding: 20px; }
+        
+        /* Main Container */
+        .container { width: 90%; margin: auto; }
+
+        /* Styling for the Pokédex Table */
+        .pokedex { width: 100%; border-collapse: collapse; background: white; text-align: center; box-shadow: 0px 4px 8px rgba(0,0,0,0.1); }
+        .pokedex th, .pokedex td { border: 2px solid #333; padding: 12px; }
+        .pokedex th { background-color: #ff0000; color: white; text-transform: uppercase; letter-spacing: 1px; }
+        .pokedex img { width: 100px; height: auto; transition: transform 0.2s; }
+        .pokedex img:hover { transform: scale(1.1); }
+        .rating { color: gold; font-size: 1.2em; }
+
+        /* Link Styling */
+        .nav-link { text-align: center; margin-bottom: 20px; }
+        .nav-link a { font-weight: bold; color: #cc0000; text-decoration: none; border: 1px solid #cc0000; padding: 10px; border-radius: 5px; }
+        .nav-link a:hover { background-color: #cc0000; color: white; }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center;">Pokémon Master Data List</h1>
+    
+    <div class="nav-link">
+        <a href="pokedex.html">Go to Midterm Lab: Nested Table View</a>
+    </div>
+
+    <div class="container">
+        <table class="pokedex">
+            <thead>
+                <tr>
+                    <th>Pokémon</th><th>Name</th><th>Type</th><th>Power Level</th>
+                    <th>Pokémon</th><th>Name</th><th>Type</th><th>Power Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/001.png" alt="Bulbasaur"></td>
+                    <td>Bulbasaur</td><td>Grass/Poison</td><td class="rating">⭐⭐⭐</td>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/004.png" alt="Charmander"></td>
+                    <td>Charmander</td><td>Fire</td><td class="rating">⭐⭐⭐⭐</td>
+                </tr>
+                <tr>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/007.png" alt="Squirtle"></td>
+                    <td>Squirtle</td><td>Water</td><td class="rating">⭐⭐⭐</td>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/025.png" alt="Pikachu"></td>
+                    <td>Pikachu</td><td>Electric</td><td class="rating">⭐⭐⭐⭐⭐</td>
+                </tr>
+                <tr>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/133.png" alt="Eevee"></td>
+                    <td>Eevee</td><td>Normal</td><td class="rating">⭐⭐⭐⭐</td>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/143.png" alt="Snorlax"></td>
+                    <td>Snorlax</td><td>Normal</td><td class="rating">⭐⭐⭐⭐⭐</td>
+                </tr>
+                <tr>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/094.png" alt="Gengar"></td>
+                    <td>Gengar</td><td>Ghost/Poison</td><td class="rating">⭐⭐⭐⭐⭐</td>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/149.png" alt="Dragonite"></td>
+                    <td>Dragonite</td><td>Dragon/Flying</td><td class="rating">⭐⭐⭐⭐⭐</td>
+                </tr>
+                <tr>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/054.png" alt="Psyduck"></td>
+                    <td>Psyduck</td><td>Water</td><td class="rating">⭐⭐</td>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/039.png" alt="Jigglypuff"></td>
+                    <td>Jigglypuff</td><td>Normal/Fairy</td><td class="rating">⭐⭐⭐</td>
+                </tr>
+                <tr>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/150.png" alt="Mewtwo"></td>
+                    <td>Mewtwo</td><td>Psychic</td><td class="rating">⭐⭐⭐⭐⭐⭐</td>
+                    <td><img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/151.png" alt="Mew"></td>
+                    <td>Mew</td><td>Psychic</td><td class="rating">⭐⭐⭐⭐⭐⭐</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
